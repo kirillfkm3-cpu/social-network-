@@ -1,0 +1,2 @@
+DROP INDEX IF EXISTS idx_followers;
+DROP TABLE IF EXISTS followers;
